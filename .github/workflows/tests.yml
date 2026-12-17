@@ -1,0 +1,11 @@
+name: tests
+on: push                      # run on every push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest    # a fresh Linux machine from GitHub
+    steps:
+      - uses: actions/checkout@v7     # download your code
+      - uses: astral-sh/setup-uv@v7   # install uv
+      - run: uv sync                  # rebuild .venv from uv.lock
+      - run: uv run pytest            # run the tests
