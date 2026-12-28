@@ -1,0 +1,25 @@
+{
+  "query": [
+    {
+      "code": "Þjóðerni",
+      "selection": {"filter": "all", "values": ["*"]}
+    },
+    {
+      "code": "Ár",
+      "selection": {"filter": "all", "values": ["*"]}
+    },
+    {
+      "code": "Mánuður",
+      "selection": {"filter": "all", "values": ["*"]}
+    },
+    {
+      "code": "Landshluti",
+      "selection": {"filter": "item", "values": ["IS"]}
+    },
+    {
+      "code": "Eining",
+      "selection": {"filter": "item", "values": ["0"]}
+    }
+  ],
+  "response": {"format": "json-stat2"}
+}
